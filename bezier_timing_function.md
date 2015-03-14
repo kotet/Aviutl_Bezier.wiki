@@ -1,4 +1,3 @@
-﻿# bezier\_timing\_function.anm
 AviUtl上でCSSのcubic-bezierが使えたらいいなという希望の元作られたアニメーション効果のスクリプトである。導入の際はlib_bezier.luaが前提ファイルとして同じディレクトリに必要となる。
 
 ## パラメータ一覧
