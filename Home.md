@@ -1,1 +1,4 @@
-Welcome to the Aviutl_Bezier wiki!
+# AviUtl_Bezier
+これはAviUtl_Bezier内のスクリプトの使い方を書いたwikiである。
+
+これからいろいろ書き足していくのである。
