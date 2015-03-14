@@ -1,4 +1,4 @@
-# AviUtl_Bezier
-�����AviUtl_Bezier���̃X�N���v�g�̎g������������wiki�ł���B
+﻿# AviUtl_Bezier
+これはAviUtl_Bezier内のスクリプトの使い方を書いたwikiである。
 
-���ꂩ�炢�낢�돑�������Ă����̂ł���B
+これからいろいろ書き足していくのである。
